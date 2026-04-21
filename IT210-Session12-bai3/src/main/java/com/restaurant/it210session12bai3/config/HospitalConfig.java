@@ -20,3 +20,9 @@ public class HospitalConfig {
         System.out.println("Hotline: " + hotline);
     }
 }
+
+// Phần 1 – Phân tích
+// Dễ thay đổi: chỉ sửa 1 file
+// Tách môi trường: dev / test / prod dùng config khác nhau
+// Code sạch hơn: không lẫn config
+// Dễ quản lý: gom tất cả thông số 1 chỗ
